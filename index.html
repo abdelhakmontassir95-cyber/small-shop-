@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض البزاطم التفاعلي</title>
+    <link rel="stylesheet" href="style-wallet.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="slider-container">
+        
+        <div class="background-image" style="background-image: url('image/Background.jpg');"></div>
+        
+        <div class="slider-content">
+
+            <div class="wallet-card active" data-index="0">
+                <img src="image/wallet.jpg" alt="محفظة كلاسيكية" class="wallet-img">
+                <h2 class="wallet-title">1. البزطام الكلاسيكي</h2>
+                <p class="wallet-description">تصميم أنيق وجلد طبيعي فاخر. الأفضل للاجتماعات الرسمية.</p>
+                <button class="details-button">تفاصيل وطلب</button>
+            </div>
+
+            <div class="wallet-card" data-index="1">
+                <img src="image/slim.jpg" alt="محفظة عصرية نحيفة" class="wallet-img">
+                <h2 class="wallet-title">2. البزطام النحيف (Slim)</h2>
+                <p class="wallet-description">عملي، نحيف، ومناسب للجيب الخلفي. تصميم عصري بخامات خفيفة.</p>
+                <button class="details-button">تفاصيل وطلب</button>
+            </div>
+
+            <div class="wallet-card" data-index="2">
+                <img src="image/sport.jpg" alt="محفظة رياضية متينة" class="wallet-img">
+                <h2 class="wallet-title">3. البزطام الرياضي</h2>
+                <p class="wallet-description">متانة فائقة ومقاومة للماء. مثالي للمغامرات والاستخدام اليومي الخشن.</p>
+                <button class="details-button">تفاصيل وطلب</button>
+            </div>
+
+        </div>
+
+        <button class="slider-button prev">❮</button>
+        <button class="slider-button next">❯</button>
+
+        <div class="indicators">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+
+    </div>
+
+    <div class="details-view" id="details-view">
+        <button class="back-button" id="back-to-slider">⬅️ العودة للمنتجات</button>
+
+        <div class="details-content">
+            
+            <h1 class="details-title" id="details-product-title">اسم المنتج</h1>
+            
+            <div class="info-tag">صنع يدوي بجلد طبيعي</div>
+
+            <div class="media-gallery">
+                <iframe id="details-video" width="100%" height="315" src="" frameborder="0" allowfullscreen></iframe>
+                
+                <div class="image-previews">
+                    <img src="placeholder-1.jpg" alt="صورة للمحفظة 1" class="preview-img">
+                    <img src="placeholder-2.jpg" alt="صورة للمحفظة 2" class="preview-img">
+                    <img src="placeholder-3.jpg" alt="صورة للمحفظة 3" class="preview-img">
+                </div>
+            </div>
+
+            <div class="product-features" id="product-features">
+                <h3>لماذا هذا البزطام هو اختيارك الأفضل؟</h3>
+                <ul>
+                    </ul>
+            </div>
+
+            <div class="order-buttons">
+                <a id="messenger-btn" href="https://m.me/abdelhak.montassir.5" target="_blank" class="order-btn messenger-btn">
+                    طلب المنتج عبر ماسنجر 💬
+                </a>
+                
+                <a id="whatsapp-btn" href="#" target="_blank" class="order-btn whatsapp-btn">
+                    طلب المنتج عبر واتساب 📞
+                </a>
+                
+            </div>
+            
+                <div class="lightbox-modal" id="lightbox-modal">
+        <span class="close-lightbox" id="close-lightbox">✖️</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="صورة مكبرة" class="lightbox-media active-media">
+            <iframe id="lightbox-video" width="100%" height="100%" src="" frameborder="0" allowfullscreen class="lightbox-media"></iframe>
+        </div>
+    </div>
+    
+    <script src="script-wallet.js"></script>
+</body>
+</html>
+
+            
+    
